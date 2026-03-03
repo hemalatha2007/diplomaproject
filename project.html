@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {box-sizing: border-box}
+
+body, html {
+  height: 90%;
+  margin: 0;
+  font-family: Arial;
+}
+
+.tablink {
+  background-color: #5e4cc4;
+  color: white;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 17px;
+  width: 33.3%;
+}
+
+.tablink:hover {
+  background-color: #9b9898;
+}
+
+.tabcontent {
+  color: rgb(40, 39, 39);
+  display: none;
+  padding: 50px 20px;
+  height: auto;
+}
+#Home, #HiringCompanies ,#Departments{
+    background-color: #E6E6FA; 
+    color: black; 
+}
+
+
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid black;
+  padding: 10px;
+  text-align: left;
+}
+th {
+  background-color:#45a049;
+  color: white;
+}
+
+.btn {
+    padding: 30px 40px;
+    font-size: 16px;
+    border: none;
+    border-radius:5px;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+}
+.login-btn {
+    background-color:#007bff;
+}
+.signup-btn {
+    background-color:#007bff;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+#myPanel {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    margin: auto;
+    text-align: center; 
+    position: relative;
+    overflow: hidden;
+}
+
+
+#myPanel {
+    background-color: #dbe4ff; 
+    padding: 20px;
+    border-radius: 10px; 
+    width: 80%;
+    height: 400px; 
+    margin: auto;
+    text-align: center; 
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); 
+    overflow-y: auto; 
+	
+}
+.placement-box {
+  width: 800px;
+  height: 100px;
+  background: linear-gradient(45deg, #B0E0E6);
+  color: #5D4037;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  padding: 10px;
+  position: relative;
+  border: 3px solid #1E1E1E;
+  font-family: 'Georgia', serif; 
+  font-size: 20px; 
+  font-weight: 600; 
+  letter-spacing: 0.5px; 
+  line-height: 1.4;
+}
+.placement-box strong { 
+    font-size: 22px;
+}
+}
+h1.welcome-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    font-weight: 700;
+    color: #808000;
+    text-align: center;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    margin: 30px 0;
+    border-bottom: 3px double #00FFFF;
+    padding-bottom: 15px;
+    text-transform: uppercase;
+    animation: fadeIn 2s ease-in-out;
+    line-height: 1.2;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+
+</style>
+</head>
+<body>
+
+<button class="tablink" onclick="openPage('Home', this, 'grey')">Home</button>
+<button class="tablink" onclick="openPage('HiringCompanies', this, 'grey')" id="defaultOpen">Hiring Companies</button>
+<button class="tablink" onclick="openPage('Departments', this, 'grey')">Departments</button>
+
+<div id="Home" class="tabcontent">
+  <div style="display: flex; flex-direction: column; align-items: center; margin: 40px;">
+    <div style="display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 10px;">
+<div class="placement-box">
+      <img src="Gpcw2.png" style="width: 180px; height: 120px;">
+
+    <strong>Government Polytechnic College for Women</strong><br>
+</div>
+    <div style="display: flex; gap: 10px;">
+	        <button class="btn login-btn" onclick="location.href='login.html'">Login</button>
+        <button class="btn signup-btn" onclick="location.href='signup.html'">Sign Up</button>
+    </div>
+</div>
+      <h1><i>---------------------------WELCOME TO PLACEMENT SYSTEM--------------------------</i></h1>
+
+      <img src="image.png" style="width: 1000px; height: 500px;">
+
+     <h1> -------------------------------LOCATION MAP------------------------------------</h1>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4732.198937873905!2d76.9757389!3d11.015910199999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85831eb61e941%3A0x522604d3351b3619!2sGovernment%20Polytechnic%20College%20For%20Women%2Ccoimbatore!5e1!3m2!1sen!2smy!4v1737007012469!5m2!1sen!2smy" 
+        width="300" height="200" align="right" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+ 
+<div style="max-width: 800px; margin: auto; padding: 20px; font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+    <font color="darkblue"><h2>------------ABOUT US--------------</h2></font>
+    
+    <font color="purple"><h2>Government Polytechnic College for Women, Coimbatore</h2></font>
+
+    <p style="text-align: justify;">
+        A recognized institute by AICTE aims at providing value-added technical education and training to women students at the Diploma level through a variety of modes of delivery.
+    </p>
+
+    <ul style="list-style-type: disc; padding-left: 20px;">
+        <li>Offering formal and non-formal continuing education pattern of training using up-to-date resources to meet the changing needs of the dynamic society.</li>
+        <li>Providing effective placement services and promoting entrepreneurial activities.</li>
+        <li>Imparting knowledge and skills and inculcating creativity and optimism among unemployed, downtrodden women, including physically disabled individuals in both rural and urban areas.</li>
+    </ul>
+
+    <h3 style="color: #0056b3;">We believe in making our institute "A CENTRE OF EXCELLENCE" through:</h3>
+
+    <ul style="1">
+        <li>Conscious practice of equity.</li>
+        <li>Innovative, creative, and responsive leadership.</li>
+        <li>Well-trained, dedicated, competent, and committed faculty.</li>
+        <li>Highly motivated students.</li>
+        <li>Fostering total personality development.</li>
+        <li>Promoting total quality management.</li>
+        <li>Developing high ethical and moral values in our attitude, thought, and action.</li>
+    </ul>
+</div>
+
+</div>
+</div>
+</div>
+<div id="HiringCompanies" class="tabcontent">
+  <div id="myPanel">
+    <button class="closebtn" onclick="closeNav()">&times;</button>
+    <h2>Hiring Companies and Interview Dates</h2>
+    <div class="panel-content">
+      <h3><u>Computer Engineering:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=ABC%20Tech%20Pvt%20Ltd">ABC Tech Pvt Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">15th February 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=XYZ%20Solutions">XYZ Solutions</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">20th February 2025</span></p>
+      <hr>
+
+      <h3><u>Civil Engineering:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=BuildWell%20Pvt%20Ltd">BuildWell Pvt Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">22nd February 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=Construx%20Ltd">Construx Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">28th February 2025</span></p>
+      <hr>
+
+      <h3><u>Mechanical Engineering:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=MechMaster%20Industries">MechMaster Industries</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">25th February 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=AutoTech%20Ltd">AutoTech Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">2nd March 2025</span></p>
+      <hr>
+
+      <h3><u>Electronics and Electrical Engineering:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=Eltech%20Corp">Eltech Corp</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">1st March 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=ElectroMaster%20Ltd">ElectroMaster Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">5th March 2025</span></p>
+      <hr>
+
+      <h3><u>Garment Technology:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=FashionTech%20Pvt%20Ltd">FashionTech Pvt Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">10th March 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=Trendy%20Apparel%20Ltd">Trendy Apparel Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">15th March 2025</span></p>
+      <hr>
+
+      <h3><u>Commercial Practice:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=RetailTech%20Corp">RetailTech Corp</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">18th March 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=SalesForce%20Ltd">SalesForce Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">22nd March 2025</span></p>
+      <hr>
+
+      <h3><u>Computer Technology:</u></h3>
+      <p><strong>Company 1:</strong> <a href="selected_students.php?company_name=SoftWorks%20Ltd">SoftWorks Ltd</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">3rd April 2025</span></p>
+      <p><strong>Company 2:</strong> <a href="selected_students.php?company_name=DataSolutions">DataSolutions</a></p>
+      <p><strong>Interview Date:</strong> <span class="highlight-date">7th April 2025</span></p>
+      <hr>
+      <br>
+</div>
+</div>
+
+  <div class="panel-image">
+        <img src="ABCTechnologies-logo-770x400.png" alt="Placement Image" align="center"style="width: 500%; max-width: 500px; display: block; margin: 20px auto;">
+    <img src="images-removebg-preview.png" alt="Placement Image" align="center"style="width: 200%; max-width: 200px; display: block; margin: 20px auto;">
+    <img src="images__1_-removebg-preview.png" alt="Placement Image" align="center"style="width: 250%; max-width: 250px; display: block; margin: 20px auto;">
+    <img src="images__2_-removebg-preview.png" alt="Placement Image" style="width: 250%; max-width: 250px; display: block; margin: 20px auto;">
+   <img src="images__3_-removebg-preview.png" alt="Placement Image"align="center" style="width: 450%; max-width: 450px; display: block; margin: 20px auto;">
+    <img src="Eltech-logo-removebg-preview.png" alt="Placement Image"align="center" style="width: 450%; max-width: 450px; display: block; margin: 20px auto;">
+    <img src="b4aa2ba3d44c09e0fd6f7ccbb01b147a-removebg-preview.png" alt="Placement Image"align="center" style="width: 450%; max-width: 450px; display: block; margin: 20px auto;">
+    <img src="fashion-new-1024x247.png" alt="Placement Image"align="center" style="width: 450%; max-width: 450px; display: block; margin: 20px auto;">
+    <img src="1.CONSTRUX_PRIMARY_LOGO-removebg-preview copy.png" alt="Placement Image" align="center"style="width: 450%; max-width: 450px; display: block; margin: 20px auto;">
+    <img src="WhatsApp_Image_2025-02-01_at_18.34.42_7843314c-removebg-preview.png"alt="Placement Image" align="center"style="width: 300%; max-width: 300px; display: block; margin: 20px auto;">
+    <img src="WhatsApp_Image_2025-02-01_at_18.34.45_b0b6f373-removebg-preview.png"alt="Placement Image" align="center"style="width: 300%; max-width: 300px; display: block; margin: 20px auto;">
+    <img src="WhatsApp_Image_2025-02-01_at_18.34.42_db1f07e5-removebg-preview.png"alt="Placement Image" align="center"style="width: 200%; max-width: 200px; display: block; margin: 20px auto;">
+
+</div>
+  </div>
+</div>
+
+
+  </div>
+</div>
+</div>
+<div id="Departments" class="tabcontent">
+<div>
+<h1><i>Departments:</i></h1>
+  <strong><font color="purple"><i><h2>Computer Engineering:</h2></i></font></strong><br>
+  <br>
+<img src="image3.jpeg" style="width:500px; height: 300px;">  <ul>
+    <li>Focus: Deals with the design and development of computer hardware and software systems.</li>
+    <li>Involves a deep understanding of digital electronics, computer architecture, and how hardware and software interact.</li>
+    <li>Emphasis on the creation of computer systems, from individual components to complex networks.</li>
+<br>
+    <b><font color="orange">Key Aspects:</font></b>
+    <ul>
+      <li>Hardware design (e.g., microprocessors, circuit boards).</li>
+      <li>Software development for hardware interaction (e.g., embedded systems).</li>
+      <li>Networking and communication systems.</li>
+      <li>Integration of hardware and software.</li>
+    </ul>
+  </ul>
+</div>
+
+<div>
+  <strong><font color="purple"><i><h2>Computer Technology:</h2></i></font></strong><br>
+  <br>
+<img src="image_6.jpeg" style="width:500px; height: 300px;"> 
+  <ul>
+    <li>Focus: A broader term that encompasses the application of computers and technology to solve problems.</li>
+    <li>Includes the use, management, and support of computer systems and software.</li>
+    <li>Often involves applying existing technologies rather than designing new ones.</li>
+    <br>
+	<b><font color="orange">Key Aspects:</font></b>
+    <ul>
+      <li>Information technology (IT) management.</li>
+      <li>Network administration.</li>
+      <li>Software application usage and support.</li>
+      <li>Database management.</li>
+      <li>Cybersecurity.</li>
+    </ul>
+  </ul>
+</div>
+
+<div>
+  <strong><font color="purple"><h2>Garment Technology:</h2></font></strong><br>
+   <br>
+<img src="gt.jpeg" style="width:500px; height: 300px;"> 
+  <ul>
+    <li>Focus: Applies engineering and scientific principles to the design, production, and management of apparel and textile products.</li>
+    <li>Involves understanding of textile materials, manufacturing processes, and quality control.</li>
+    <li>Emphasis on optimizing production efficiency, sustainability, and garment performance.</li>
+    <br>
+	<b><font color="orange">Key Aspects:</font></b>
+    <ul>
+      <li>Textile science and material properties.</li>
+      <li>Pattern engineering and garment design.</li>
+      <li>Manufacturing processes (cutting, sewing, finishing).</li>
+      <li>Production planning and management.</li>
+      <li>Quality control and testing.</li>
+      <li>Computer-aided design (CAD) and manufacturing (CAM).</li>
+      <li>Sustainable and ethical garment production.</li>
+    </ul>
+  </ul>
+</div>
+<div>
+          <strong><font color="purple"><h2>Civil Engineering:</h2></font></strong><br>
+		  <br>
+<img src="ct.jpeg" style="width:500px; height: 300px;"> 
+          <ul>
+            <li>Focus: Deals with the design, construction, and maintenance of the physical and naturally built environment, including public works.</li>
+            <li>Involves understanding of structural mechanics, hydraulics, and materials science.</li>
+            <li>Emphasis on infrastructure development, sustainability, and safety.</li>
+            <br>
+			<b><font color="orange">Key Aspects:</font></b>
+            <ul>
+              <li>Structural engineering (buildings, bridges).</li>
+              <li>Geotechnical engineering (foundations, soil).</li>
+              <li>Transportation engineering (roads, railways).</li>
+              <li>Water resources engineering (dams, canals).</li>
+              <li>Environmental engineering (water and waste treatment).</li>
+              <li>Construction management.</li>
+            </ul>
+          </ul>
+        </div>
+
+        <div>
+          <strong><font color="purple"><h2>Mechanical Engineering:</h2></font></strong><br>
+		   <br>
+<img src="me.jpeg" style="width:500px; height: 300px;"> 
+          <ul>
+            <li>Focus: Deals with the design, manufacturing, and operation of mechanical systems and machines.</li>
+            <li>Involves understanding of thermodynamics, mechanics, and materials science.</li>
+            <li>Emphasis on energy systems, automation, and product design.</li>
+            <br>
+			<b><font color="orange">Key Aspects:</font></b>
+            <ul>
+              <li>Design and manufacturing.</li>
+              <li>Thermal and fluid systems.</li>
+              <li>Control systems and automation.</li>
+              <li>Robotics.</li>
+              <li>Materials engineering.</li>
+              <li>Energy and power generation.</li>
+            </ul>
+          </ul>
+        </div>
+
+        <div>
+          <strong><font color="purple"><h2>Electronics and Electrical Engineering:</h2></font></strong><br>
+		   <br>
+<img src="ece.jpeg" style="width:500px; height: 300px;"> 
+          <ul>
+            <li>Focus: Deals with the design, development, and application of electrical and electronic systems and components.</li>
+            <li>Involves understanding of circuit theory, electromagnetism, and signal processing.</li>
+            <li>Emphasis on power systems, electronics, and telecommunications.</li>
+            <br>
+			<b><font color="orange">Key Aspects:</font></b>
+            <ul>
+              <li>Power generation, transmission, and distribution.</li>
+              <li>Electronic circuits and systems.</li>
+              <li>Control systems.</li>
+              <li>Telecommunications.</li>
+              <li>Signal processing.</li>
+              <li>Embedded systems.</li>
+            </ul>
+          </ul>
+        </div>
+
+        <div>
+          <strong><font color="purple"><h2>Commercial Practice:</h2></font></strong><br>
+		   <br>
+<img src="download.jpeg" style="width:500px; height: 300px;"> 
+          <ul>
+            <li>Focus: Deals with the principles and practices of commerce, trade, and business operations.</li>
+            <li>Involves understanding of economics, marketing, and management.</li>
+            <li>Emphasis on business strategy, financial management, and legal aspects of commerce.</li>
+            <br>
+			<b><font color="orange">Key Aspects:</font></b>
+            <ul>
+              <li>Marketing and sales.</li>
+              <li>Financial accounting and management.</li>
+              <li>Business law and ethics.</li>
+              <li>Human resources management.</li>
+              <li>Supply chain management.</li>
+              <li>International business.</li>
+            </ul>
+          </ul>
+        </div>
+ <script>
+function openPage(pageName, elmnt, color) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+  tablinks = document.getElementsByClassName("tablink");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].style.backgroundColor = "";
+  }
+  document.getElementById(pageName).style.display = "block";
+  elmnt.style.backgroundColor = color;
+}
+
+document.getElementById("defaultOpen").click();
+
+</script>
+
+</body>
+</html>
